@@ -1,4 +1,9 @@
 # Mana Rythu 🌾
+<p align="center">
+  <img src="assets/branding/github-banner.svg"
+       alt="Mana Rythu"
+       width="100%">
+</p>
 
 **మీ వ్యవసాయానికి మీ స్వరం — Your voice for your farming**
 
