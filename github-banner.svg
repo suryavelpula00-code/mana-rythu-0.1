@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183D2B"/><stop offset="1" stop-color="#356B45"/></linearGradient><pattern id="lines" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 48L48 0" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="2"/></pattern></defs>
+<rect width="1600" height="560" fill="url(#bg)"/><rect width="1600" height="560" fill="url(#lines)"/>
+<circle cx="1370" cy="270" r="230" fill="#F5F1E5" opacity=".06"/><circle cx="1370" cy="270" r="170" fill="#F5F1E5" opacity=".05"/>
+<g transform="translate(1110 95) scale(1.55)">
+<path d="M90 15 C40 8 24 50 43 86 C65 77 83 50 90 15Z" fill="#8DBF62"/><path d="M94 15 C143 11 160 49 141 84 C119 76 101 49 94 15Z" fill="#4D9561"/><path d="M92 20L92 235" stroke="#F5F1E5" stroke-width="8"/><path d="M92 52C58 50 53 28 66 16C84 16 95 31 92 52Z" fill="#F6D365"/><path d="M94 91C126 90 137 70 124 56C107 57 93 73 94 91Z" fill="#D99A22"/><path d="M92 132C60 130 50 110 64 96C82 97 95 113 92 132Z" fill="#F6D365"/><path d="M94 173C126 171 137 151 124 137C107 138 93 154 94 173Z" fill="#D99A22"/><path d="M92 235C70 207 52 201 30 205C40 234 64 251 92 255Z" fill="#4D9561"/><path d="M94 235C116 207 137 202 158 208C149 236 124 252 94 255Z" fill="#8DBF62"/>
+</g>
+<text x="110" y="245" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="96" font-weight="800" fill="#FFFDF5">Mana Rythu</text>
+<text x="118" y="318" font-family="Noto Sans Telugu,Nirmala UI,sans-serif" font-size="43" fill="#E8EBDD">మీ వ్యవసాయానికి మీ స్వరం</text>
+<text x="118" y="405" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" letter-spacing="3" fill="#D7E4D2">TELUGU-FIRST AGRICULTURE ASSISTANT</text>
+</svg>

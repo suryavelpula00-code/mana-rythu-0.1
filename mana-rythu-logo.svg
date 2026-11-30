@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
+<title id="title">Mana Rythu logo</title><desc id="desc">A golden grain and green leaf mark beside the Mana Rythu name.</desc>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F6D365"/><stop offset="1" stop-color="#D99A22"/></linearGradient><linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8DBF62"/><stop offset="1" stop-color="#2F7650"/></linearGradient></defs>
+<g transform="translate(22 14)">
+<path d="M88 20 C52 20 42 52 52 83 C64 76 79 58 88 20Z" fill="url(#green)"/>
+<path d="M91 20 C124 19 143 42 132 73 C116 67 99 49 91 20Z" fill="#4D9561"/>
+<path d="M91 20 L91 166" stroke="#28543B" stroke-width="8" stroke-linecap="round"/>
+<path d="M91 35 C64 35 61 19 70 10 C85 9 93 19 91 35Z" fill="url(#gold)"/>
+<path d="M92 59 C120 58 127 41 116 31 C101 31 91 42 92 59Z" fill="url(#gold)"/>
+<path d="M91 83 C63 82 57 67 68 56 C82 57 92 68 91 83Z" fill="url(#gold)"/>
+<path d="M92 108 C120 107 128 91 117 80 C102 81 92 92 92 108Z" fill="url(#gold)"/>
+<path d="M91 133 C67 132 61 118 72 108 C84 109 92 119 91 133Z" fill="url(#green)"/>
+<path d="M91 166 C78 151 69 145 54 145 C59 164 72 176 91 179" fill="#4D9561"/>
+<path d="M92 166 C106 151 118 146 133 148 C128 166 113 178 92 180" fill="#8DBF62"/>
+</g>
+<text x="190" y="103" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="64" font-weight="750" fill="#244B35">Mana Rythu</text>
+<text x="194" y="151" font-family="Noto Sans Telugu, Nirmala UI, sans-serif" font-size="25" fill="#64745F">మీ వ్యవసాయానికి మీ స్వరం</text>
+</svg>
